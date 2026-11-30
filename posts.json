@@ -1,6 +1,16 @@
 {
   "posts": [
     {
+      "title": "The SLA Was Green for Nine Months. The Overtime Sheet Explains Why.",
+      "slug": "insight-sla-green-overtime-explains-why",
+      "date": "2026-11-30",
+      "category": "SYSTEMS ARCHITECTURE",
+      "readTime": "4 min",
+      "file": "insight-sla-green-overtime-explains-why.html",
+      "excerpt": "Every number on the SLA slide was real and audited. Underneath it, the same forty people were quietly working the hours that made it true, and nobody had costed what that was worth.",
+      "published": true
+    },
+    {
       "title": "Every Seat Had a Named Backup. Half the Backups Were Already Halfway Out the Door.",
       "slug": "insight-backups-already-halfway-out",
       "date": "2026-11-27",
