@@ -1259,6 +1259,16 @@
       "file": "insight-audit-passed-process-changed-twice.html",
       "excerpt": "A compliance certificate is a snapshot of a process that was true once, decaying from the moment it was issued, at a rate nobody between audits is measuring.",
       "published": true
+    },
+    {
+      "title": "The Cross-Training Matrix Said Everyone Was Qualified. Nobody Had Touched the Second Queue in Four Months.",
+      "slug": "insight-cross-trained-nobody-touched-queue",
+      "date": "2026-12-02",
+      "category": "SYSTEMS ARCHITECTURE",
+      "readTime": "5 min",
+      "file": "insight-cross-trained-nobody-touched-queue.html",
+      "excerpt": "A certification is a snapshot of a skill that was true on the day it was tested, decaying every day it goes unused while the matrix still shows green.",
+      "published": true
     }
   ]
 }
