@@ -1269,6 +1269,16 @@
       "file": "insight-cross-trained-nobody-touched-queue.html",
       "excerpt": "A certification is a snapshot of a skill that was true on the day it was tested, decaying every day it goes unused while the matrix still shows green.",
       "published": true
+    },
+    {
+      "title": "Utilization Hit Ninety-Five Percent. The People Who Teach the Floor Had No Hours Left.",
+      "slug": "insight-utilization-no-hours-left-to-teach",
+      "date": "2026-12-03",
+      "category": "SYSTEMS ARCHITECTURE",
+      "readTime": "5 min",
+      "file": "insight-utilization-no-hours-left-to-teach.html",
+      "excerpt": "The utilization number was the best the quarter had seen. Nobody was tracking the mentoring hours it quietly cancelled, or the cohort that paid for them two quarters later.",
+      "published": true
     }
   ]
 }
