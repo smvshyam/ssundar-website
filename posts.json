@@ -1279,6 +1279,16 @@
       "file": "insight-utilization-no-hours-left-to-teach.html",
       "excerpt": "The utilization number was the best the quarter had seen. Nobody was tracking the mentoring hours it quietly cancelled, or the cohort that paid for them two quarters later.",
       "published": true
+    },
+    {
+      "title": "The Skills Matrix Said Full Coverage. The Queue That Needed Three Skills at Once Had Four People Who Qualified.",
+      "slug": "insight-matrix-said-coverage-four-had-all-three",
+      "date": "2026-12-04",
+      "category": "SYSTEMS ARCHITECTURE",
+      "readTime": "5 min",
+      "file": "insight-matrix-said-coverage-four-had-all-three.html",
+      "excerpt": "The skills matrix showed healthy coverage on every individual skill. The queue needed three of them in the same person at once, and only four people on the floor qualified.",
+      "published": true
     }
   ]
 }
