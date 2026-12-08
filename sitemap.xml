@@ -671,4 +671,10 @@
   <url><loc>https://ssundar.com/time-to-proficiency</loc><priority>0.9</priority><changefreq>monthly</changefreq><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://ssundar.com/march-bench</loc><priority>0.8</priority><changefreq>monthly</changefreq><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://ssundar.com/the-leak-upstairs</loc><priority>0.8</priority><changefreq>monthly</changefreq><lastmod>2026-12-04</lastmod></url>
+  <url>
+    <loc>https://ssundar.com/insight-quality-score-sample-size-never-changed</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
