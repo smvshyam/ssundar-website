@@ -1309,6 +1309,16 @@
       "file": "insight-quality-score-sample-size-never-changed.html",
       "excerpt": "The monthly quality review opens on the same slide it opened on in January. A single line, flat across twelve months, sitting at ninety eight percent.",
       "published": true
+    },
+    {
+      "title": "Three Deep for Every Critical Seat. All Three Learned It From the Same Person.",
+      "slug": "insight-bench-three-deep-same-trainer",
+      "date": "2026-12-10",
+      "category": "SYSTEMS ARCHITECTURE",
+      "excerpt": "A coverage matrix with three names in every critical seat measures headcount, not independence, and most of those three names trace back to the same single teacher.",
+      "readTime": "5 min",
+      "file": "insight-bench-three-deep-same-trainer.html",
+      "published": true
     }
   ]
 }
