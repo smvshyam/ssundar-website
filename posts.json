@@ -1319,6 +1319,16 @@
       "readTime": "5 min",
       "file": "insight-bench-three-deep-same-trainer.html",
       "published": true
+    },
+    {
+      "title": "Attrition Hit Its Target All Year. It Took the Wrong Quartile.",
+      "slug": "insight-attrition-target-wrong-quartile",
+      "date": "2026-12-11",
+      "category": "SYSTEMS ARCHITECTURE",
+      "excerpt": "A flat attrition rate inside the target band counts heads, not capability, and the quarter it quietly takes your best quartile is the quarter the number looks healthiest.",
+      "readTime": "4 min",
+      "file": "insight-attrition-target-wrong-quartile.html",
+      "published": true
     }
   ]
 }
