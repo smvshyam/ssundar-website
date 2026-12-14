@@ -1329,6 +1329,16 @@
       "readTime": "4 min",
       "file": "insight-attrition-target-wrong-quartile.html",
       "published": true
+    },
+    {
+      "title": "Shrinkage Held at Nine Percent All Quarter. The Kind of Shrinkage Changed.",
+      "slug": "insight-shrinkage-flat-kind-changed",
+      "date": "2026-12-14",
+      "category": "SYSTEMS ARCHITECTURE",
+      "readTime": "4 min",
+      "file": "insight-shrinkage-flat-kind-changed.html",
+      "excerpt": "A shrinkage number can sit inside its target band for a full quarter while the mix underneath it quietly swaps planned hours for unplanned ones, and nobody built a report for the swap.",
+      "published": true
     }
   ]
 }
