@@ -1,6 +1,16 @@
 {
   "posts": [
     {
+      "title": "Internal Mobility Hit a Three-Year High. Nobody Moved Into the Seat That Needed Them.",
+      "slug": "insight-internal-mobility-wrong-seats",
+      "date": "2026-12-15",
+      "category": "SYSTEMS ARCHITECTURE",
+      "readTime": "4 min",
+      "file": "insight-internal-mobility-wrong-seats.html",
+      "excerpt": "Internal mobility hit a three year high. The dashboard counted every move the same, which meant it never noticed that the seats actually constraining delivery were the last ones to fill.",
+      "published": true
+    },
+    {
       "title": "The Average Handle Time Was Flat All Quarter. The Spread Around It Wasn't.",
       "slug": "insight-average-was-flat-spread-wasnt",
       "date": "2026-12-09",
