@@ -1349,6 +1349,16 @@
       "file": "insight-shrinkage-flat-kind-changed.html",
       "excerpt": "A shrinkage number can sit inside its target band for a full quarter while the mix underneath it quietly swaps planned hours for unplanned ones, and nobody built a report for the swap.",
       "published": true
+    },
+    {
+      "title": "The Span of Control Held at One to Twelve All Year. What the Twelve Needed Didn't.",
+      "slug": "insight-span-of-control-twelve-changed",
+      "date": "2026-12-16",
+      "category": "SYSTEMS ARCHITECTURE",
+      "readTime": "4 min",
+      "file": "insight-span-of-control-twelve-changed.html",
+      "excerpt": "Span of control held steady at one to twelve all year. The ratio counted heads, not what each twelve actually needed from the supervisor running them.",
+      "published": true
     }
   ]
 }
