@@ -1359,6 +1359,16 @@
       "file": "insight-span-of-control-twelve-changed.html",
       "excerpt": "Span of control held steady at one to twelve all year. The ratio counted heads, not what each twelve actually needed from the supervisor running them.",
       "published": true
+    },
+    {
+      "title": "First-Call Resolution Held at Seventy-Eight Percent All Year. What Counted as Resolved Moved Twice.",
+      "slug": "insight-resolved-definition-moved-twice",
+      "date": "2026-12-17",
+      "category": "SYSTEMS ARCHITECTURE",
+      "readTime": "4 min",
+      "file": "insight-resolved-definition-moved-twice.html",
+      "excerpt": "A flat first-call resolution rate can survive two quiet redefinitions of what counts as resolved, and the dashboard has no column for the rewrite, only for the rate.",
+      "published": true
     }
   ]
 }
