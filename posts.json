@@ -1379,6 +1379,16 @@
       "file": "insight-resolved-definition-moved-twice.html",
       "excerpt": "A flat first-call resolution rate can survive two quiet redefinitions of what counts as resolved, and the dashboard has no column for the rewrite, only for the rate.",
       "published": true
+    },
+    {
+      "title": "Average Tenure on the Floor Held at Fourteen Months. The Middle Band Went Missing.",
+      "slug": "insight-tenure-flat-middle-went-missing",
+      "date": "2026-12-21",
+      "category": "SYSTEMS ARCHITECTURE",
+      "readTime": "4 min",
+      "file": "insight-tenure-flat-middle-went-missing.html",
+      "excerpt": "Average tenure on the floor held steady at fourteen months. It was an average of two growing populations, and the middle band that trains the new one had nearly disappeared.",
+      "published": true
     }
   ]
 }
