@@ -1,6 +1,16 @@
 {
   "posts": [
     {
+      "title": "The Backlog Count Held at Two Hundred All Quarter. The Oldest Case in It Turned Eleven Weeks Old.",
+      "slug": "insight-backlog-flat-oldest-case-eleven-weeks",
+      "date": "2026-12-25",
+      "category": "SYSTEMS ARCHITECTURE",
+      "readTime": "4 min",
+      "file": "insight-backlog-flat-oldest-case-eleven-weeks.html",
+      "excerpt": "The open-case count held flat at two hundred for thirteen weeks running. The created-date field shows a small handful of cases have been aging silently at the bottom of that same flat total the whole time.",
+      "published": true
+    },
+    {
       "title": "Training Hours Per Agent Held at Forty a Year for Three Cohorts Running. The Share Spent on Compliance Doubled.",
       "slug": "insight-training-hours-compliance-share-doubled",
       "date": "2026-12-24",
