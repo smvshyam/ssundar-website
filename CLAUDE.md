@@ -173,7 +173,10 @@ first, ours second. Never "AI-era", never a tagline above the headline, never an
 - Contracting entity is SSUNDAR. EXLPRS is not named as the contracting party anywhere.
 - Cleared figures only: 77→93% (90 days, headcount up 70%); 30 working days→4, errors down over 90%;
   ~30% fewer new-hire attritions and underperformers; 70→89% CSAT; 79→89% (second cohort 88→98%);
-  5.00 facilitator / 100% would recommend. HOLD (never publish): 22–25%, 30–40%, ~90%, 44 trainers.
+  5.00 facilitator / 100% would recommend; 44 trainers certified across three cohorts (India and North America);
+  94% satisfaction (India TTT cohort, all 15); 83% trainer feedback (North America TTT cohort of 21); 83% Design
+  Thinking lab (North America, all 7 leaders) — cleared by Shyam 2026-12-10, sector-level only.
+  HOLD (never publish): 22–25%, 30–40%, ~90%.
   NEVER: $2.1M, 35%, 97.2%, 82.6→96, "10 to 15% of revenue", client names, city names, "four continents".
   Geography is "Asia, North America and Europe".
 - GA4 key events: `bench_red_week`, `question_answered`, `engage_submit` (carries region, budget owner,
@@ -256,3 +259,36 @@ five days = 41% of annual reach. The gap is conversion and consistency, not reac
 - bench-sim.js: optional "cost of the gap" (currency + fully loaded monthly cost per seat). Cost = seat-weeks below need x monthly cost x 12/52; also shows what the first action recovers; in summary, COO brief and share link (&c=&cur=). GA `sim_cost_entered`. User-supplied, never stored, no default figure.
 - /bench-calculator: standalone calculator page (WebApplication schema, sitemap), linked from homepage section 03.
 - Homepage section 04 has a static SVG week 0-16 gates diagram above the table (hidden under 700px; the table carries it on phones).
+
+## 2026-12-04 Search strategy reset
+- Search targets the buyer's PROBLEM language, not services. "Leadership skills training" is deprioritised (kept as a route into /programs#leadership-readiness). Priority clusters: time to proficiency, first-90-day attrition, ramp readiness, team-leader readiness.
+- New pages: /time-to-proficiency (hub; 10 articles carry a `data-hub` "Part of a series" link to it), /march-bench and /the-leak-upstairs (definition pages, DefinedTerm schema; 3 leadership articles link to the latter). All cleared figures only.
+- /bench-calculator retitled "Ramp-Up and Time-to-Proficiency Calculator (Free)" with FAQ + FAQPage schema.
+- Entity: Person (about#shyam) has alternateName, sameAs LinkedIn profile + company page + treeng.ai; Organization no longer lists "Shyam Sundar MV" as an alternateName; WebSite node added to the homepage graph.
+- GSC Links (2026-12-04): 90 external links, 86 from linkedin.com; real referring sites ~2. Authority is the gap. Q1 plan: the 2027 Bench Readiness Survey (plan in the Build April 2026 folder).
+
+## 2026-12-06 Location, reach, title (Shyam)
+- Shyam is based in Hyderabad and operates virtually, worldwide. Schema: Organization address Hyderabad, Telangana; areaServed "Worldwide" everywhere (except the India-specific SEO page). The delivered RECORD stays "Asia, North America and Europe".
+- No public phone number. Contact = WhatsApp link wa.me/919663974926 (contactPoint url), email, Calendly.
+- Title: "Founder, SSUNDAR. · Organisation and performance transformation". Avoid "advisor" (the /about H1 says "Not an advisor describing them") and "consultant".
+- Google Business Profile NOT created: a virtual, worldwide business is not eligible (GBP requires in-person contact at an address or in a service area).
+- Career map (shyam-careermap.netlify.app, Netlify site 034f71bc-a877-4736-97e0-544473601f03, single index.html, no repo) updated via Netlify API zip deploy: intro, tag, stats, meta description, Amazon title "Senior Global Training Leader".
+
+## 2026-12-10 Career map: SSUNDAR stage rewritten (EXLPRS folded in)
+- Source material: D:\Training Content and Strategy Consulting\MarketStar (client, never named publicly; "a global sales-outsourcing firm"). Engagements 2025-26: ASCEND (10-day team-lead program, APAC), EMERGE (manager program, Leadership Capability Standard, 8 sessions, simulation-scored certification, 8 batches), Facilitation Skills Certification Program (5-day TTT: NA cohort 21, trainer feedback 83%; APAC cohort 15, 94% satisfaction; closure emails Nov 2025), Design Thinking labs (India pilot; NA 3-day lab, 7 leaders, 83%).
+- Those figures are on the career map only. They are NOT in the claims register and must not ship on ssundar.com until Shyam clears them. The "44 trainers" HOLD stays: only 21 + 15 are documented by closure emails.
+- Career map deploys: use the Netlify file-digest API (POST deploy with {"files":{"/index.html":sha1}} then PUT the file). A zip POST served index.html as text/plain on 2026-12-06. Working copy: Build April 2026/careermap-index.html.
+
+## 2026-12-10 Figures cleared by Shyam
+- 44 trainers certified (three TTT cohorts: US, Hyderabad, Bengaluru), 94%, 83%, 83% are cleared. "44" is no longer HOLD. On ssundar.com: no client name, no city names ("India and North America").
+- ASCEND framing (Shyam): leadership PIPELINE creation; high-potential frontline talent trained on foundational skills to become the top 1% of frontline leaders in the industry. Shyam owned it end to end (interview questionnaires, panel alignment on question types, content, execution); co-facilitated with other faculty.
+- Live on /evidence (case 06 metrics + new case 07 Leadership pipeline) and /programs (facilitator-certification, design-thinking, leadership-readiness "On record" lines).
+- Career map now has 10 chapters: SSUNDAR overview + ASCEND, EMERGE, Facilitation Skills Certification, Design Thinking Labs as their own stages, then Amazon → 2000-12. Layout generalised (hub angles/RING/overview zoom computed from STAGES.length; world 6800px). Backup of the 6-chapter version: Build April 2026/careermap-index.backup-2026-12-10.html.
+
+## 2026-12-10 EXLPRS does not exist (Shyam, binding, no compromises)
+- EXLPRS LLP is closed. Never mention EXLPRS on any public surface (ssundar.com, career map, LinkedIn copy, PDFs, emails). All work done under EXLPRS is SSUNDAR. work. Do not write "formerly EXLPRS", "incl. EXLPRS" or similar.
+- Remaining internal-only identifiers (CSS selector #exlprs-cookie-banner, localStorage key exlprs_cookie_consent, CORS origin) are invisible; renaming the cookie key would reset every visitor's consent, so leave them unless Shyam asks.
+
+## 2026-12-10 Program names are under NDA (Shyam)
+- The client's program names (the 10-day frontline program and the manager program referred to above) are NDA. Never use them publicly. Public names: "Frontline Leadership Pipeline" and "Manager Certification Program". Career map chips: "Leader pipeline", "Manager cert.". The 6-chapter career-map backup was deleted because it carried the names.
+- 2026-12-11 career map condensed: 9 chapters, 46 cards, 57 stops, ~920 words, "~3 minutes". Program chapters have 4 cards with per-stage label overrides (st.labels); stages may omit branches (layout spaces whatever cards exist). Sutherland + early career merged into "Foundations". Award program names and the client project name removed.
