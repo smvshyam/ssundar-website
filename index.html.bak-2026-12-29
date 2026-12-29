@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bench forecasting for GCCs, BPO and shared services | SSUNDAR.</title>
+<meta name="description" content="A 90-day forecast of delivery-ready seats for global capability centres (GCCs), BPO, shared services and contact centres — time to proficiency, new-hire attrition and ramp, quantified on your own data in four weeks.">
+<meta name="keywords" content="global capability centre, GCC workforce planning, time to proficiency, new-hire attrition, bench strength, ramp-up planning, shared services capability, BPO operations, speed to competency, capability building, offshore delivery, seat readiness">
+<meta property="og:title" content="Bench forecasting for GCCs, BPO and shared services | SSUNDAR.">
+<meta property="og:description" content="Know in January whether your March bench will hold. Bench forecasting and time-to-proficiency diagnosis for GCCs, BPO and shared services.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://ssundar.com/">
+<meta property="og:image" content="https://ssundar.com/og-default.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="canonical" href="https://ssundar.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://ssundar.com/#org", "name": "SSUNDAR.", "alternateName": ["SSUNDAR", "Ssundar", "SSUNDAR Consulting"], "url": "https://ssundar.com/", "logo": "https://ssundar.com/logo.png", "image": "https://ssundar.com/og-default.png", "email": "shyam@ssundar.com", "founder": {"@type": "Person", "@id": "https://ssundar.com/about#shyam", "name": "Shyam Sundar MV", "url": "https://ssundar.com/about", "sameAs": ["https://www.linkedin.com/in/shyamsundarmv/"]}, "description": "Bench forecasting and capability architecture for global capability centres (GCCs), BPO, shared services, contact centres and sales-as-a-service operations.", "areaServed": {"@type": "Place", "name": "Worldwide"}, "knowsAbout": ["Global capability centres", "GCC workforce planning", "Time to proficiency", "New-hire attrition", "Bench strength", "Ramp-up planning", "Shared services capability", "BPO operations", "Speed to competency", "Capability building", "Workforce readiness", "Operational excellence", "Frontline leadership development"], "sameAs": ["https://www.linkedin.com/company/ssundar/", "https://www.linkedin.com/in/shyamsundarmv/"], "address": {"@type": "PostalAddress", "addressLocality": "Hyderabad", "addressRegion": "Telangana", "addressCountry": "IN"}, "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "url": "https://wa.me/919663974926", "email": "shyam@ssundar.com", "availableLanguage": ["English", "Hindi"], "areaServed": "Worldwide"}, {"@type": "ContactPoint", "contactType": "customer service", "url": "https://calendly.com/shyam-ssundar/30min"}]}, {"@type": "WebSite", "@id": "https://ssundar.com/#website", "url": "https://ssundar.com/", "name": "SSUNDAR.", "publisher": {"@id": "https://ssundar.com/#org"}, "inLanguage": "en"}, {"@type": "Service", "@id": "https://ssundar.com/#capability-forward", "name": "Capability Forward", "serviceType": "Bench forecasting and capability architecture", "provider": {"@id": "https://ssundar.com/#org"}, "areaServed": {"@type": "Place", "name": "Worldwide"}, "audience": {"@type": "BusinessAudience", "audienceType": "Global capability centres, BPO, shared services, contact centres, sales-as-a-service"}, "description": "A 90-day forward view of delivery-ready seats against need, per account and per cohort, with one owned action for every red flag. Entry point: the March Bench Diagnosis, a four-week diagnosis on one account.", "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Capability Forward", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "March Bench Diagnosis", "description": "Four weeks, one account: a 90-day bench forecast, attrition by tenure, a signed baseline and one recommended action with an owner, a date and a number."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Capability Forward activation", "description": "120 days: coaching loops live by week 8, client declaration by week 12, measured gain and handover by week 16."}}]}}, {"@type": "FAQPage", "@id": "https://ssundar.com/#faq", "mainEntity": [{"@type": "Question", "name": "What is time to proficiency, and why does it decide margin?", "acceptedAnswer": {"@type": "Answer", "text": "Time to proficiency is the gap between an offer and a hire who can carry the work unsupervised. It has two halves most operations report as one: offer-to-floor, which ends at graduation, and the days after graduation before the seat actually earns. An account is paying for those seats the whole time, so the length of that window — not the headcount number — is what decides whether the quarter makes margin."}}, {"@type": "Question", "name": "How do you forecast a bench 90 days out?", "acceptedAnswer": {"@type": "Answer", "text": "Per account and per cohort, from signals the operation already generates: dialer statistics, quality scores, attendance and assessments. Tenured attrition, new-hire attrition and seats still in ramp are modelled separately rather than reported as one number, so an existing-business gap is visible as early as a ramp gap. The output is delivery-ready seats against seats needed at 30, 60 and 90 days, with an honest uncertainty band and the first week the bench falls below 90% of need."}}, {"@type": "Question", "name": "What data do you need, and does anything leave our environment?", "acceptedAnswer": {"@type": "Answer", "text": "One extract from systems you already run. No new platform to host, no audio stored, and no employee-facing step without your legal sign-off. Indicator scores are kept; transcripts are read only where signals disagree."}}, {"@type": "Question", "name": "Who owns this — operations or L&D?", "acceptedAnswer": {"@type": "Answer", "text": "Operations. The diagnosis is priced against the cost of seats paid for but not yet productive, so it buys on the operations budget rather than the learning budget. Heads of L&D are usually the champion and the route in, but the number belongs to the COO, the site head or the shared-services lead."}}, {"@type": "Question", "name": "What does the engagement cost and how long is it?", "acceptedAnswer": {"@type": "Answer", "text": "The entry point is a four-week diagnosis on one account: a 90-day bench forecast, attrition modelled by tenure, a baseline your controller signs, and one recommended action with an owner, a date and a number. It is a fixed fee for one account, and the fee is part of the engagement total rather than on top of it. If the diagnosis finds no material gap, we say so and stop."}}]}]}</script>
+<style>
+/* ══════════════════════════════════════════════════════════════════════
+   SSUNDAR. homepage — editorial system (2026-11-11)
+   Static by rule: no snapping, no reveals, no motion. Restraint does the work.
+   One accent: red, for the primary action and genuine alarm. Nothing else is red.
+   ══════════════════════════════════════════════════════════════════════ */
+body{background:var(--ink);color:var(--ivory);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:rgba(199,169,119,.28)}
+.nav{position:fixed}
+
+/* ---- rhythm ---- */
+.pn{padding:clamp(72px,8.5vw,132px) var(--px);border-top:1px solid var(--hair);position:relative}
+.pn.hero0{padding-top:clamp(132px,15vw,200px);padding-bottom:clamp(76px,9vw,124px);border-top:0}
+.pn .in{width:100%;max-width:1180px;margin:0 auto}
+
+/* ---- eyebrow ---- */
+.k{font-family:var(--body);font-size:11px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--sand);display:block;margin:0 0 28px;padding-bottom:14px;border-bottom:1px solid var(--hair)}
+.k::before{display:none}
+
+/* ---- display type: mixed case, tight, generous margin ---- */
+h1.t,h2.t{font-family:var(--body);font-weight:600;text-transform:none;letter-spacing:-.035em;
+  line-height:1.03;margin:0 0 26px;color:var(--ivory)}
+h1.t{font-size:clamp(34px,5.1vw,70px);max-width:17ch}
+h2.t{font-size:clamp(25px,3.1vw,45px);max-width:22ch}
+.t .soft{color:var(--mute);font-weight:400}
+.t .dot{color:var(--red)}
+
+/* ---- prose ---- */
+.l{font-family:var(--body);font-size:clamp(16.5px,1.15vw,18.5px);font-weight:400;line-height:1.68;
+  color:var(--mute);max-width:64ch;margin:0 0 18px}
+.l strong{color:var(--ivory);font-weight:600}
+.theirs{font-family:var(--body);font-style:italic;font-weight:400;font-size:clamp(17px,1.35vw,21px);
+  line-height:1.5;color:var(--sand);margin:0 0 20px;max-width:46ch}
+.q{font-family:var(--body);font-weight:500;font-size:clamp(18px,1.9vw,27px);line-height:1.32;letter-spacing:-.018em;
+  color:var(--ivory);border-left:2px solid var(--red);padding:2px 0 2px 24px;margin:34px 0 0;max-width:34ch}
+.small{font-family:var(--body);font-size:13px;font-weight:400;letter-spacing:.005em;line-height:1.7;
+  color:var(--faint);margin-top:22px;max-width:92ch}
+.small a{color:var(--sand);text-decoration:none;border-bottom:1px solid rgba(199,169,119,.35)}
+.small a:hover{color:var(--ivory);border-bottom-color:var(--ivory)}
+.small strong{color:var(--ivory);font-weight:600}
+
+/* ---- actions ---- */
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:15px 28px;
+  font-family:var(--body);font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  text-decoration:none;background:var(--red);color:#fff;border:1px solid var(--red);cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease}
+.btn:hover{background:#B9181D;border-color:#B9181D}
+.btn.g{background:transparent;border-color:rgba(237,234,228,.28);color:var(--ivory)}
+.btn.g:hover{background:rgba(237,234,228,.07);border-color:rgba(237,234,228,.5)}
+
+/* ---- fact strip ---- */
+.proofbar{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;margin-top:30px;padding:16px 20px;border-left:2px solid var(--sand);background:var(--ink-2);font-family:var(--body);font-size:14px;line-height:1.5;color:var(--mute)}
+.proofbar b{color:var(--ivory);font-weight:600;margin-right:6px}
+.proofbar a{color:var(--sand);text-decoration:none;font-size:13px;margin-left:auto;white-space:nowrap}
+.proofbar a:hover{text-decoration:underline}
+.pp{background:#000;border-top:1px solid var(--red)}
+.pp-h{font-family:var(--body);font-weight:700;font-size:clamp(38px,5.6vw,84px);line-height:1.02;letter-spacing:-.025em;color:var(--ivory);margin:18px 0 0;text-transform:none}
+.pp-s{font-family:var(--body);font-weight:500;font-size:clamp(22px,2.4vw,34px);line-height:1.2;color:var(--red);margin:20px 0 0}
+.pp-b{font-family:var(--body);font-size:clamp(17px,1.35vw,20px);line-height:1.65;color:var(--mute);max-width:62ch;margin:30px 0 0}
+.pp-v{font-family:var(--body);font-weight:600;font-size:clamp(20px,1.9vw,26px);line-height:1.3;color:var(--ivory);margin:26px 0 0;padding-left:16px;border-left:2px solid var(--red)}
+.pp-l{display:flex;flex-wrap:wrap;gap:12px 32px;margin:30px 0 0}
+.pp-l a{color:var(--sand);text-decoration:none;font-weight:600;font-size:15px;letter-spacing:.02em}
+.pp-l a:hover{text-decoration:underline}
+.gates-fig{margin:34px 0 10px;padding:22px 20px 16px;border:1px solid var(--hair);background:var(--ink-2)}@media(max-width:700px){.gates-fig{display:none}}
+.fx{display:grid;gap:1px;background:var(--hair);margin-top:38px;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+@media(min-width:760px){.fx.c4{grid-template-columns:repeat(4,1fr)}.fx.c3{grid-template-columns:repeat(3,1fr)}
+  .fx.c2{grid-template-columns:repeat(2,1fr)}.fx.c6{grid-template-columns:repeat(6,1fr)}}
+.fx>div{background:var(--ink);padding:26px 24px 24px}
+.fx b{display:block;font-family:var(--body);font-weight:600;font-size:clamp(26px,2.5vw,38px);
+  line-height:1;letter-spacing:-.035em;margin-bottom:12px;color:var(--ivory)}
+.fx b i{font-style:normal;color:var(--faint);font-size:.44em;font-weight:500;letter-spacing:.04em;margin-left:.35em}
+.fx span{font-family:var(--body);font-size:14.5px;font-weight:400;line-height:1.6;color:var(--mute);display:block}
+.fx .m{display:block;margin-top:14px;padding-top:12px;border-top:1px solid var(--hair);
+  font-family:var(--body);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--faint);font-style:normal}
+
+/* ---- status marks ---- */
+.st{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:11px;vertical-align:middle;
+  position:relative;top:-3px}
+.st.g{background:var(--ok)}.st.r{background:var(--bad)}.st.a{background:var(--warn)}
+
+/* ---- tables ---- */
+table.tb{width:100%;border-collapse:collapse;margin-top:34px;font-family:var(--body);font-size:15.5px;line-height:1.6}
+table.tb th,table.tb td{text-align:left;vertical-align:top;padding:18px 24px 18px 0;border-top:1px solid var(--hair);color:var(--mute)}
+table.tb th{font-family:var(--body);font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--faint);white-space:nowrap;padding-top:0;border-top:0;padding-bottom:14px}
+table.tb td:first-child{color:var(--faint);width:30%}
+table.tb td b{color:var(--ivory);font-weight:600}
+table.tb tr:last-child td{border-bottom:1px solid var(--hair)}
+@media(max-width:700px){table.tb,table.tb tbody,table.tb tr,table.tb td,table.tb th{display:block;width:100%}
+  table.tb th{padding-bottom:6px}table.tb td{padding:10px 0;border-top:0}
+  table.tb tr{border-top:1px solid var(--hair);padding:14px 0}
+  table.tb td:first-child{width:100%;font-size:13px;letter-spacing:.04em}}
+
+.two{display:grid;gap:clamp(28px,3.5vw,56px)}
+@media(min-width:900px){.two{grid-template-columns:1fr 1fr}}
+
+/* ---- after-the-diagnostic list ---- */
+.after .list{border-top:1px solid var(--hair);margin-top:34px}
+.after a.row{display:block;text-decoration:none;color:var(--ivory);background:transparent;
+  padding:24px 0;border-bottom:1px solid var(--hair);transition:padding-left .2s ease}
+.after a.row:hover{padding-left:12px}
+.after a.row b{display:block;font-family:var(--body);font-weight:600;font-size:17px;letter-spacing:-.012em;
+  text-transform:none;margin-bottom:7px}
+.after a.row span{font-family:var(--body);font-size:14.5px;line-height:1.6;color:var(--mute)}
+
+/* ══ the model ══════════════════════════════════════════════════════ */
+.geos{display:grid;gap:1px;background:var(--hair);margin-top:30px;border:1px solid var(--hair)}
+@media(min-width:640px){.geos{grid-template-columns:repeat(3,1fr)}}
+/* nine regions: stay 3x3 at every width so no cell is left empty */
+.geos label{display:flex;flex-direction:column;gap:4px;min-height:64px;padding:15px 16px;
+  background:var(--ink);cursor:pointer;position:relative;transition:background .18s ease}
+.geos label:hover{background:var(--ink-2)}
+.geos label.on{background:var(--ink-2);box-shadow:inset 2px 0 0 var(--sand)}
+.geos input{position:absolute;opacity:0;width:1px;height:1px}
+.geos b{font-family:var(--body);font-weight:600;font-size:14.5px;letter-spacing:-.005em;color:var(--mute);text-transform:none}
+.geos label.on b{color:var(--ivory)}
+.geos span{font-family:var(--body);font-size:11.5px;letter-spacing:.01em;color:var(--faint);line-height:1.45}
+
+.simwrap{display:grid;gap:clamp(24px,3vw,44px);margin-top:34px}
+@media(min-width:960px){.simwrap{grid-template-columns:1.3fr .78fr;align-items:start}.simwrap>div:last-child{position:sticky;top:88px;max-height:calc(100vh - 108px);overflow:auto}}
+
+.geotabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.geotabs button{min-height:40px;padding:0 15px;background:transparent;border:1px solid var(--hair);
+  color:var(--faint);font-family:var(--body);font-size:12px;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;cursor:pointer;transition:all .18s ease}
+.geotabs button:hover{color:var(--ivory);border-color:rgba(237,234,228,.3)}
+.geotabs button.on{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
+
+.watch{font-family:var(--body);font-size:14px;line-height:1.6;color:var(--mute);margin:0 0 22px;
+  padding:16px 18px;border-left:2px solid var(--sand);background:rgba(199,169,119,.05)}
+.watch b{color:var(--ivory);font-weight:600}
+.watch em{display:block;margin-top:8px;font-style:normal;font-family:var(--body);font-size:11px;
+  font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+
+/* inputs — a considered form, not a control panel */
+.ctl{background:var(--ink-2);border:1px solid var(--hair);padding:24px}
+.ctl .f{margin:0 0 20px}
+.ctl .f:last-of-type{margin-bottom:8px}
+.ctl label{display:block;font-family:var(--body);font-size:11px;font-weight:600;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--faint);margin:0 0 9px}
+.ctl label small{text-transform:none;letter-spacing:0;color:rgba(237,234,228,.3);font-weight:400;font-size:11.5px}
+.ctl label output{float:right;color:var(--ivory);letter-spacing:.06em}
+.ctl input[type=number]{width:100%;min-height:48px;background:var(--ink);border:1px solid var(--hair);
+  color:var(--ivory);font-family:var(--body);font-weight:600;font-size:18px;letter-spacing:-.01em;
+  padding:0 14px;margin-bottom:8px;transition:border-color .18s ease}
+.ctl input[type=number]:focus{outline:none;border-color:var(--sand)}
+.ctl input[type=range]{width:100%;height:22px;margin:0;accent-color:var(--sand);background:transparent;cursor:pointer}
+.ctl .row2g{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ctl .row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.ctl .close,.sheetbtn{display:none}
+#copyall{width:100%;margin-top:6px;min-height:46px;font-size:11.5px;letter-spacing:.1em}
+
+/* summary */
+.summary{margin-top:34px;padding:22px 24px;background:var(--ink-2);border:1px solid var(--hair);
+  border-left:2px solid var(--sand)}
+.summary p{font-family:var(--body);font-size:16.5px;line-height:1.55;color:var(--mute);margin:0}
+.summary p b{color:var(--ivory);font-weight:600}
+.dotst{width:8px;height:8px;border-radius:50%;display:inline-block;background:var(--ok);flex:none;margin-right:10px}
+.dotst.r{background:var(--bad)}.dotst.g{background:var(--ok)}
+
+/* scorecards */
+.scorecards{display:grid;gap:18px;margin-top:18px}
+.sc{background:var(--ink-2);border:1px solid var(--hair);padding:28px 26px 24px;cursor:pointer;
+  transition:border-color .18s ease}
+.sc:hover{border-color:rgba(237,234,228,.2)}
+.sc.on{border-color:rgba(237,234,228,.26)}
+.sc header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.sc h3{font-family:var(--body);font-weight:600;text-transform:none;letter-spacing:-.02em;
+  font-size:clamp(20px,2.1vw,27px);margin:0;color:var(--ivory)}
+.sc .hl{font-family:var(--body);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+  margin:0;padding:7px 12px;border:1px solid}
+.sc.red .hl{color:#E08A90;border-color:rgba(168,50,58,.7);background:rgba(168,50,58,.12)}
+.sc.amber .hl{color:#DCBA7E;border-color:rgba(176,138,66,.7);background:rgba(176,138,66,.12)}
+.sc.green .hl{color:#8FC7A8;border-color:rgba(78,138,104,.7);background:rgba(78,138,104,.12)}
+.sc.red .dotst{background:var(--bad)}.sc.amber .dotst{background:var(--warn)}.sc.green .dotst{background:var(--ok)}
+
+.sc .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--hair);
+  border:1px solid var(--hair)}
+@media(min-width:620px){.sc .facts{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1100px){.sc .facts{grid-template-columns:repeat(6,1fr)}}
+.sc .facts div{background:var(--ink-2);padding:16px 14px}
+.sc .facts b{display:block;font-family:var(--body);font-weight:600;font-size:clamp(22px,2vw,28px);
+  line-height:1;letter-spacing:-.035em;color:var(--ivory)}
+.sc .facts span{display:block;font-family:var(--body);font-size:11px;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--faint);margin-top:8px;line-height:1.45}
+
+.sc .strip{display:grid;grid-template-columns:repeat(13,1fr);gap:2px;margin-top:22px}
+.sc .strip span{display:block;text-align:center;font-family:var(--body);font-size:12.5px;font-weight:600;
+  letter-spacing:-.01em;padding:10px 0 9px;color:var(--ivory)}
+.sc .strip span i{display:block;font-style:normal;font-size:9px;font-weight:500;letter-spacing:.08em;
+  opacity:.55;margin-bottom:4px}
+.sc .strip .g{background:rgba(78,138,104,.3);box-shadow:inset 0 -2px 0 var(--ok)}
+.sc .strip .r{background:rgba(168,50,58,.34);box-shadow:inset 0 -2px 0 var(--bad)}
+.sc .striplbl{font-family:var(--body);font-size:11.5px;letter-spacing:.04em;color:var(--faint);margin:10px 0 0}
+
+.sc .lbl{font-family:var(--body);font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--sand);margin:28px 0 4px}
+.sc .why{list-style:none;margin:0;padding:0}
+.sc .why li{display:grid;grid-template-columns:62px 1fr;gap:16px;padding:14px 0;
+  border-top:1px solid var(--hair);font-family:var(--body);font-size:14.5px;line-height:1.58;color:var(--mute)}
+.sc .why li b{font-family:var(--body);font-weight:600;font-size:23px;letter-spacing:-.035em;color:var(--ivory);line-height:1.1}
+.sc .why li em{font-style:normal;color:var(--ivory);font-weight:600}
+
+.sc .act{margin-top:22px;padding:20px 22px;border-left:2px solid var(--red);background:rgba(227,30,36,.055)}
+.sc .act p{font-family:var(--body);font-size:15px;line-height:1.6;color:var(--mute);margin:0 0 10px}
+.sc .act p:last-child{margin-bottom:0}
+.sc .act p b{color:var(--ivory);font-weight:600}
+.sc .act .lbl{margin:0 0 6px}
+.sc.green .act{border-left-color:var(--ok);background:rgba(78,138,104,.06)}
+.sc.green .act .lbl{color:var(--ok)}
+
+.faq{margin-top:30px;border-top:1px solid var(--hair)}
+.fq{padding:24px 0;border-bottom:1px solid var(--hair)}
+@media(min-width:900px){.fq{display:grid;grid-template-columns:.9fr 1.4fr;gap:clamp(24px,4vw,64px)}}
+.fq h3{font-family:var(--body);font-weight:600;font-size:17.5px;letter-spacing:-.012em;line-height:1.35;
+  color:var(--ivory);margin:0 0 10px;text-transform:none}
+@media(min-width:900px){.fq h3{margin:0}}
+.fq p{font-family:var(--body);font-size:15.5px;line-height:1.68;color:var(--mute);margin:0;max-width:64ch}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+section.pn{scroll-margin-top:84px}
+@media(max-width:560px){
+  .sc .strip span{font-size:10px;padding:7px 0 6px}
+  .sc .strip span i{font-size:7.5px;letter-spacing:.02em}
+  .sc .why li{grid-template-columns:48px 1fr;gap:12px}
+  .sc .why li b{font-size:19px}
+  .ctl .row3{gap:8px}
+}
+
+/* ---- footer, quieter ---- */
+footer.footer{background:var(--ink);border-top:1px solid var(--hair)}
+.footer-link{font-family:var(--body);font-size:14px;font-weight:500;letter-spacing:.01em;
+  color:var(--mute);text-decoration:none;transition:color .18s ease}
+.footer-link:hover{color:var(--ivory)}
+.footer-link .dot{color:var(--red)}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/"><img src="/logo-wordmark-light.png" alt="SSUNDAR. — Judgment-Centered Leadership Design" class="nav-logo-img" width="880" height="231"></a>
+    <div class="nav-links">
+    <a class="nav-link" href="/insights">Writing<span class="dot">.</span></a>
+    <a class="nav-link" href="/evidence">Evidence<span class="dot">.</span></a>
+    <div class="nav-dd"><a class="nav-link" href="/programs" aria-haspopup="true">Programs<span class="dot">.</span></a><div class="nav-dd-menu" role="menu"><a class="nav-dd-top" href="/capability-forward"><b>Capability Forward</b> &middot; the March Bench Diagnosis &rarr;</a><div class="nav-dd-cols"><div class="nav-dd-col"><p>Operations, quality and ramp</p><a href="/programs#quality-turnaround">Quality and Performance Turnaround</a><a href="/programs#onboarding-excellence">Onboarding Excellence System</a><a href="/programs#training-bench">Seasonal Training Bench Models</a><a href="/programs#performance-consulting">Performance Consulting</a></div><div class="nav-dd-col"><p>Leadership</p><a href="/programs#leadership-performance-architecture">Leadership Performance Architecture</a><a href="/programs#leadership-readiness">Leadership Readiness System</a><a href="/programs#leadership-operating-system">Leadership Operating System</a><a href="/programs#play-labs">Leadership Play-Labs&trade;</a><a href="/programs#executive-presence">Executive Presence Intensive</a><a href="/programs#design-thinking">Design Thinking for Leaders</a></div><div class="nav-dd-col"><p>The learning function</p><a href="/programs#facilitator-certification">Facilitator Certification (Train-the-Trainer)</a><a href="/programs#ld-strategy">L&D Strategy and Architecture</a><a href="/programs#ai-learning">AI-Native Learning Ecosystems</a><a href="/programs#custom">Custom Enterprise Programmes</a></div></div><a class="nav-dd-all" href="/programs">All programs, what each builds and how it is measured &rarr;</a></div></div>
+    <a class="nav-link" href="/work-intelligence">Intelligence<span class="dot">.</span></a>
+    <a class="nav-link" href="/simulate">Simulate<span class="dot">.</span></a>
+    <a class="nav-link" href="/about">About<span class="dot">.</span></a>
+    <a class="nav-cta" href="/engage">Start the March Bench Diagnosis &rarr;</a>
+  </div>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-overlay" id="mobileOverlay" role="dialog" aria-label="Navigation">
+  <a href="/insights">Writing<span class="dot">.</span></a>
+  <a href="/evidence">Evidence<span class="dot">.</span></a>
+  <a href="/programs">Programs<span class="dot">.</span></a>
+  <a href="/work-intelligence">Intelligence<span class="dot">.</span></a>
+  <a href="/simulate">Simulate<span class="dot">.</span></a>
+  <a href="/about">About<span class="dot">.</span></a>
+  <a href="/engage" style="color:var(--red)">Start the March Bench Diagnosis &rarr;</a>
+</div>
+
+
+<!-- 0 · HERO: the question, the offer, the proof. Static. -->
+<section class="pn hero0" id="p0">
+  <div class="in">
+    <h1 class="t">Capability is the margin you lose before anyone forecasts it<span class="dot">.</span></h1>
+    <p class="l"><strong>Know in January whether your March bench will hold.</strong> We forecast it on your own data in four weeks, name the first action with an owner and a date, and leave your team running the method.</p>
+    <p class="q">Which account would hurt most if its March bench came in at 70% of plan?</p>
+    <div class="acts" style="margin-top:22px"><a class="btn" href="/engage">Start the March Bench Diagnosis &rarr;</a><a class="btn g" href="#sim">Model my bench first</a></div>
+    <p class="small" style="margin-top:12px">Rather talk first? <a href="https://calendly.com/shyam-ssundar/30min?utm_source=ssundar&amp;utm_medium=site&amp;utm_content=hero" target="_blank" rel="noopener noreferrer" style="color:var(--sand)">Book a 30-minute call with Shyam &rarr;</a></p>
+    <p class="proofbar"><span><b>77 &rarr; 93%</b> quality in 90 days while headcount ramped 70%</span><span><b>30 days &rarr; 4</b> resolution, errors down over 90%</span><span><b>~30%</b> fewer new-hire attritions and underperformers</span><span><b>Brandon Hall Gold 2021</b> &middot; COPC&reg; certified</span><a href="#p5">Every figure, with its mechanism &darr;</a></p>
+    <div class="fx c4">
+      <div><b>4 <i>weeks</i></b><span>One account. Forecast, attrition by tenure, signed baseline, one action with its number.</span><em class="m">The March Bench Diagnosis</em></div>
+      <div><b>120 <i>days</i></b><span>Loops live by week 8, client declaration by week 12, measured gain and handover by week 16.</span><em class="m">Capability Forward</em></div>
+      <div><b>2 <i>gates</i></b><span>Week 4 and week 16. Go or no-go at each. If there is no material gap, we say so and stop.</span><em class="m">You can stop</em></div>
+      <div><b>0 <i>new tools</i></b><span>Runs on dialer statistics, quality scores, attendance and assessments you already have. Audio discarded. Nobody ranked.</span><em class="m">Nothing to host</em></div>
+    </div>
+    <p class="small">Capability Forward &middot; entry point: the March Bench Diagnosis &middot; global capability centres (GCCs), BPO, shared services, contact centres, sales-as-a-service and people-intensive delivery &middot; Asia, North America and Europe &middot; fixed fee plus a share of the measured gain, priced on the operations budget</p>
+    <p class="small" style="margin-top:10px">Not a bench question? <a href="/programs" style="color:var(--sand)">Leadership, onboarding, quality and train-the-trainer programs &rarr;</a></p>
+  </div>
+</section>
+
+<!-- 1 · THE LEAK -->
+<section class="pn" id="p1">
+  <div class="in">
+    <p class="k">01 &middot; The leak</p>
+    <p class="theirs">&ldquo;It takes four months before a new hire is any use.&rdquo;</p>
+    <h2 class="t">You hire 100 for a requirement of 80<span class="dot">.</span> <span class="soft">The loss happens before anyone is measuring.</span></h2>
+    <p class="l">The shortfall surfaces in a QBR as a line about refreshers and backfill, after the client has felt it. By then the penalty is booked and the team leaders have spent a quarter firefighting. The name for it is time to proficiency, and it is forecastable.</p>
+    <div class="fx c3">
+      <div><b><i class="st r"></i>Never</b><span>Some never reach the floor. Offer-to-floor loss is absorbed as a hiring number, not a capability number.</span></div>
+      <div><b><i class="st a"></i>Late</b><span>Some reach it late. The seat is paid for weeks before it earns; graduation and proficiency are not the same day.</span></div>
+      <div><b><i class="st r"></i>Gone</b><span>Some leave before they are dependable. New-hire attrition is reported with tenured attrition, so its cause stays hidden.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- THE LEAK UPSTAIRS (promotion) -->
+<section class="pn pp" id="upstairs">
+  <div class="in">
+    <p class="k">The leak upstairs</p>
+    <h2 class="pp-h">Every organisation promotes its people until they reach their level of incompetence<span class="dot">.</span></h2>
+    <p class="pp-s">Then it leaves them in charge, and on their own.</p>
+    <p class="pp-b">Your best agent becomes a team leader. Your best team leader becomes a manager. Every promotion rewards the job they are leaving and ignores the one they are walking into, so everyone climbs until they land in the job they cannot do. There they stop. Nobody fires them for it. They run your floor: deciding late, escalating what they own, coaching nobody. Your new hires learn the job from them. Your early attrition starts under them. Your March bench comes up short because of them.</p>
+    <p class="pp-v">That is not their incompetence. It is the system&rsquo;s, and you own the system. Test readiness before the promotion, not after your floor has paid for it.</p>
+    <p class="pp-l"><a href="/the-leak-upstairs">Why this leaks &rarr;</a><a href="/programs#leadership-readiness">The Leadership Readiness System &rarr;</a><a href="/simulate">Test your own judgment, free &rarr;</a></p>
+  </div>
+</section>
+
+<!-- 2 · THE FORECAST -->
+<section class="pn" id="p2">
+  <div class="in">
+    <p class="k">02 &middot; The forecast</p>
+    <p class="theirs">&ldquo;Will I have enough trained people on the floor in March?&rdquo;</p>
+    <h2 class="t">A 90-day forward view of delivery-ready seats against need<span class="dot">.</span></h2>
+    <table class="tb">
+      <tr><th>Today</th><th>With Capability Forward</th></tr>
+      <tr><td>Lagging metrics in a monthly review</td><td><b>A live 90-day forecast per account</b>, with an honest uncertainty band</td></tr>
+      <tr><td>One attrition number</td><td><b>Tenured, new-hire and in-ramp attrition modelled separately</b></td></tr>
+      <tr><td>Coaching as an activity</td><td><b>One topic per associate for six weeks</b>, against a weekly step-up target</td></tr>
+      <tr><td>A red flag owned by Training</td><td><b>A red flag owned by the organisation</b>, with one named action and a date</td></tr>
+      <tr><td>Bad news in the QBR</td><td><b>An annual declaration to the client</b>: targets by quarter, risks with fixes, bad news first</td></tr>
+    </table>
+    <div class="fx c2">
+      <div><b>Runs on</b><span>Dialer statistics, quality scores, attendance, assessments &mdash; cheap signals already in your stack. No new platform. No audio stored. Nobody ranked.</span></div>
+      <div><b>Analysed by</b><span>Treeng, SSUNDAR&rsquo;s own analysis build &mdash; sixteen modules for capability and L&amp;D data &mdash; runs on your extract during the diagnostic. It is the proof the build is real, not a product you buy.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · THE MODEL (facts and figures) -->
+<section class="pn" id="sim">
+  <div class="in">
+    <p class="k">03 &middot; Your number, by geography &middot; illustrative model</p>
+    <h2 class="t">Your number, in black and white<span class="dot">.</span></h2>
+    <p class="l">Pick the geographies you are ramping, type your numbers, and read the result: delivery-ready seats week by week against the seats you need in March, red where you are below 90%, the reasons ranked by how many seats each one costs, and the first action that moves it.</p>
+    <div class="geos" id="geos" aria-label="Geographies you are ramping"></div>
+    <p class="small" style="margin-top:6px">Up to five at once. Each starts from what we watch first in that market &mdash; illustrative starting points to adjust, not benchmarks.</p>
+    <div class="simwrap">
+      <div>
+        <div class="summary" id="geosummary"></div>
+        <div class="scorecards" id="scorecards"></div>
+        <div class="acts">
+          <a class="btn" id="simcta" href="/engage">Get this on your real data in four weeks &rarr;</a><a class="btn g" href="/bench-calculator">Open the calculator on its own page</a><a class="btn g" href="/march-bench">What the March Bench means</a>
+        </div>
+        <p class="small">Illustrative model, not a forecast of your operation. The diagnosis replaces these inputs with your dialer, quality, attendance and assessment data, per geography, and your controller signs the baseline.</p>
+      </div>
+      <div>
+        <div class="ctl" id="ctl" aria-label="Simulator inputs">
+          <div class="geotabs" id="geotabs" role="tablist"></div>
+          <p class="watch" id="geowatch"></p>
+          <div class="row2g">
+            <div class="f"><label for="n-seats">Seats needed in March</label><input type="number" id="n-seats" inputmode="numeric" min="20" max="1000" step="5" value="120"><input type="range" id="seats" min="20" max="1000" step="5" value="120" aria-label="Seats needed"></div>
+            <div class="f"><label for="n-ready">Delivery-ready today</label><input type="number" id="n-ready" inputmode="numeric" min="0" max="1000" step="1" value="92"><input type="range" id="ready" min="0" max="1000" step="1" value="92" aria-label="Delivery-ready seats today"></div>
+          </div>
+          <div class="f"><label for="n-tattr">Tenured attrition <small>(% of the bench lost per month)</small></label><input type="number" id="n-tattr" inputmode="numeric" min="0" max="15" step="1" value="3"><input type="range" id="tattr" min="0" max="15" step="1" value="3" aria-label="Tenured attrition per month"></div>
+          <div class="f"><label for="n-hires">Hires per cohort <small>(a cohort starts every 3 weeks)</small></label><input type="number" id="n-hires" inputmode="numeric" min="5" max="200" step="1" value="25"><input type="range" id="hires" min="5" max="200" step="1" value="25" aria-label="Hires per cohort"></div>
+          <div class="row2g">
+            <div class="f"><label for="n-floor">Offer-to-floor days <small>(graduation)</small></label><input type="number" id="n-floor" inputmode="numeric" min="10" max="90" step="1" value="45"><input type="range" id="floor" min="10" max="90" step="1" value="45" aria-label="Offer-to-floor days"></div>
+            <div class="f"><label for="n-prof">Speed to proficiency <small>(days after graduation)</small></label><input type="number" id="n-prof" inputmode="numeric" min="7" max="60" step="1" value="21"><input type="range" id="prof" min="7" max="60" step="1" value="21" aria-label="Days from graduation to proficient"></div>
+          </div>
+          <div class="f"><label>New-hire attrition by day 30 / 60 / 90 <output id="o-att">10% / 18% / 25%</output></label>
+            <div class="row3">
+              <div><input type="number" id="n-a30" inputmode="numeric" min="0" max="40" value="10" aria-label="Attrition by day 30, percent"><input type="range" id="a30" min="0" max="40" step="1" value="10" aria-label="Attrition by day 30"></div>
+              <div><input type="number" id="n-a60" inputmode="numeric" min="0" max="60" value="18" aria-label="Attrition by day 60, percent"><input type="range" id="a60" min="0" max="60" step="1" value="18" aria-label="Attrition by day 60"></div>
+              <div><input type="number" id="n-a90" inputmode="numeric" min="0" max="70" value="25" aria-label="Attrition by day 90, percent"><input type="range" id="a90" min="0" max="70" step="1" value="25" aria-label="Attrition by day 90"></div>
+            </div></div>
+          <div class="f"><label for="n-loss">Never reach the floor <small>(% of offers, no-shows)</small></label><input type="number" id="n-loss" inputmode="numeric" min="0" max="40" step="1" value="8"><input type="range" id="loss" min="0" max="40" step="1" value="8" aria-label="Percent of hires who never reach the floor"></div>
+          <div class="f" id="costbox"><label for="n-cost">Cost of the gap <small>(optional: your fully loaded monthly cost per seat)</small></label><div style="display:flex;gap:8px"><select id="cur" aria-label="Currency" style="background:var(--ink);color:var(--ivory);border:1px solid var(--hair);padding:0 8px;font:inherit"><option value="INR">&#8377; INR</option><option value="USD">$ USD</option><option value="EUR">&euro; EUR</option><option value="GBP">&pound; GBP</option><option value="PHP">&#8369; PHP</option></select><input type="number" id="n-cost" inputmode="numeric" min="0" step="1000" placeholder="e.g. 65000" aria-label="Fully loaded monthly cost per seat" style="flex:1"></div><p class="small" style="margin-top:6px">Turns seats into money: every week a seat sits below need is paid for and not earning. Your number, never stored.</p></div>
+          <button class="btn g" id="copyall" type="button" style="width:100%;margin-top:8px">Copy hire plan and ramp speeds to all selected geographies</button>
+          <p class="small" style="margin-top:8px">A cohort starts every three weeks. Everything else is yours to set.</p>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · THE FIRST ACTION, THEN THE GATES -->
+<section class="pn" id="p4">
+  <div class="in">
+    <p class="k">04 &middot; The first action, then the gates</p>
+    <p class="theirs">&ldquo;Don&rsquo;t give me a dashboard. Tell me what to do this week.&rdquo;</p>
+    <h2 class="t">One owner<span class="dot">.</span> One date<span class="dot">.</span> One number<span class="dot">.</span></h2>
+    <p class="l">Accounts sorted by risk, red first, one recommended action each. The system recommends; a person decides. <strong>If the diagnosis finds no material gap, we say so and stop.</strong></p>
+    <figure class="gates-fig" aria-label="Timeline: week 0 account chosen; week 4 gate, forecast and baseline, go or no-go; week 8 coaching loops live; week 12 client declaration; week 16 gate, gain measured, handover, scale or stop."><svg viewBox="0 0 1000 190" role="img" style="width:100%;height:auto;display:block"><rect x="70" y="64" width="215" height="8" style="fill:var(--red);opacity:.85"/><rect x="285" y="64" width="645" height="8" style="fill:var(--sand);opacity:.55"/><text x="177" y="44" text-anchor="middle" style="fill:var(--red);font:600 14px var(--body);letter-spacing:.08em">THE MARCH BENCH DIAGNOSIS</text><text x="607" y="44" text-anchor="middle" style="fill:var(--sand);font:600 14px var(--body);letter-spacing:.08em">CAPABILITY FORWARD &middot; 120 DAYS</text><circle cx="70" cy="68" r="11" style="fill:var(--ivory);stroke:var(--ink);stroke-width:3"/><text x="70" y="118" text-anchor="middle" style="fill:var(--ivory);font:700 17px var(--body)">Week 0</text><text x="70" y="146" text-anchor="middle" style="fill:var(--mute);font:400 15px var(--body)">Account chosen</text><text x="70" y="168" text-anchor="middle" style="fill:var(--mute);font:400 15px var(--body)">Data access signed</text><rect x="272" y="55" width="26" height="26" transform="rotate(45 285 68)" style="fill:var(--red);stroke:var(--ink);stroke-width:3"/><text x="285" y="118" text-anchor="middle" style="fill:var(--ivory);font:700 17px var(--body)">Week 4 &middot; GATE</text><text x="285" y="146" text-anchor="middle" style="fill:var(--mute);font:400 15px var(--body)">Forecast + baseline</text><text x="285" y="168" text-anchor="middle" style="fill:var(--mute);font:400 15px var(--body)">Go or no-go</text><circle cx="500" cy="68" r="11" style="fill:var(--ivory);stroke:var(--ink);stroke-width:3"/><text x="500" y="118" text-anchor="middle" style="fill:var(--ivory);font:700 17px var(--body)">Week 8</text><text x="500" y="146" text-anchor="middle" style="fill:var(--mute);font:400 15px var(--body)">Coaching loops live</text><text x="500" y="168" text-anchor="middle" style="fill:var(--mute);font:400 15px var(--body)">Weekly step-ups</text><circle cx="715" cy="68" r="11" style="fill:var(--ivory);stroke:var(--ink);stroke-width:3"/><text x="715" y="118" text-anchor="middle" style="fill:var(--ivory);font:700 17px var(--body)">Week 12</text><text x="715" y="146" text-anchor="middle" style="fill:var(--mute);font:400 15px var(--body)">Client declaration</text><text x="715" y="168" text-anchor="middle" style="fill:var(--mute);font:400 15px var(--body)">Monthly forum</text><rect x="917" y="55" width="26" height="26" transform="rotate(45 930 68)" style="fill:var(--red);stroke:var(--ink);stroke-width:3"/><text x="930" y="118" text-anchor="middle" style="fill:var(--ivory);font:700 17px var(--body)">Week 16 &middot; GATE</text><text x="930" y="146" text-anchor="middle" style="fill:var(--mute);font:400 15px var(--body)">Gain measured</text><text x="930" y="168" text-anchor="middle" style="fill:var(--mute);font:400 15px var(--body)">Handover: scale or stop</text></svg><figcaption style="font-size:13px;color:var(--faint);margin-top:6px">Red diamonds are the two gates. At either one you can stop, and you keep everything built so far.</figcaption></figure>
+    <table class="tb">
+      <tr><th>Week</th><th>What you hold</th><th>What you can stop</th></tr>
+      <tr><td><b>0</b></td><td>Account chosen. Data access agreed in writing. Legal scope signed. One controller to sign the baseline.</td><td>Nothing yet. No employee-facing step without your legal sign-off.</td></tr>
+      <tr><td><b><i class="st r"></i>4 &middot; gate</b></td><td>The 90-day bench forecast with its uncertainty band and the first week it falls below 90% of need. Attrition by tenure. The agreed baseline in your own numbers. One action with owner, date and number.</td><td><b>Go or no-go.</b> No material gap: we say so and stop. You pay for the diagnosis and nothing more.</td></tr>
+      <tr><td><b>8</b></td><td>Loops live: one coaching topic per associate for six weeks against a weekly step-up target the team leader can adjust, with the reason logged.</td><td>Pause at any week; everything built so far already sits in your own tools.</td></tr>
+      <tr><td><b>12</b></td><td>Client declaration: targets by quarter, risks with fixes, bad news first. First monthly forum with Operations, Training, HR, WFM and Pricing in one room.</td><td>Stop here and you keep the forecast model, the indicator set and the forum.</td></tr>
+      <tr><td><b><i class="st r"></i>16 &middot; gate</b></td><td>Behaviour change read at 30, 60 and 90 days against the agreed indicators. Runbook and handover. Your team runs it on your own stack.</td><td><b>Decision to scale, or not.</b> The method stays licensed; nothing is held back as leverage.</td></tr>
+    </table>
+    <div class="fx c3">
+      <div><b>Fixed fee + shared gain</b><span>A fixed fee covers the work; a share of the gain the account actually measures is added, so the risk is shared. Priced on the operations budget, not the learning budget.</span></div>
+      <div><b>Licensed, not handed over</b><span>The method, the indicator set and the coaching logic remain licensed. Your team builds and runs everything on your own stack, with our direction.</span></div>
+      <div><b>Nothing new to host</b><span>Transcripts only where signals disagree. Audio discarded. Inside tools your security team has already approved.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · THE METHOD -->
+<section class="pn" id="method">
+  <div class="in">
+    <p class="k">05 &middot; The method</p>
+    <p class="theirs">&ldquo;A forecast nobody acts on is just a scoreboard.&rdquo;</p>
+    <h2 class="t">Three loops that make the forecast usable<span class="dot">.</span></h2>
+    <p class="l">A number on its own changes nothing. It changes something when a team leader can act on it this week, and when the floor trusts it enough to tell the truth early. Three loops run underneath Capability Forward, and they hold each other up.</p>
+    <div class="fx c3">
+      <div><b>Capacity</b><span>Most capacity thinking in this sector begins and ends with the new ramp: will this requisition hit threshold headcount. That is half the account. The other half is the steady-state business &mdash; who on the floor today is drifting toward an exit, a performance plan or a capability gap, and how far out that can be seen. Both are forecast, then rolled into one account view: if nothing changes, this is the gap you and the client are looking at next quarter.</span><em class="m">New ramp and existing business, same discipline</em></div>
+      <div><b>Capability</b><span>Evolution, not elimination. As the simplest work is automated, the real risk is losing the tribal knowledge along with the routine tasks. So every person in the forecast carries a paired view: what is being automated out of the role, and what they are moving up into &mdash; coaching, the harder cases a model cannot resolve, the judgment calls. Those calls get written into a shared playbook, so a reason code that lives in one team leader&rsquo;s head today survives them moving on, up or out.</span><em class="m">The playbook is the asset, not the training calendar</em></div>
+      <div><b>Safety</b><span>The objection to showing people where they stand is that it breeds anxiety &mdash; or that they disengage because a model has decided their fate. The answer is not to hide the forecast. A person is only ever at risk for one reason: falling meaningfully short of a target they already knew about. They see their own trajectory before anyone else does, and are asked what help they need rather than told what the consequence will be.</span><em class="m">Accountability and safety are not in tension here</em></div>
+    </div>
+
+    <h2 class="t" style="margin-top:clamp(56px,6vw,88px)">The habit that earns the next mandate<span class="dot">.</span></h2>
+    <p class="l">Every durable client relationship follows the same arc. Trust starts on paper. It gets verified when a ramp actually runs. It is reinforced or eroded through business as usual. Only then does it open into growth. Capability Forward is built to win at every stage of that arc, not just the first.</p>
+    <p class="l">The mechanism is a habit rather than a model: <strong>declare the plan before the client asks for it, and bring bad news before the client finds it.</strong> At kickoff, the 90-day forecast and the quarterly glide path go to the client up front &mdash; here is where we are, here is where we are headed, here is what could move it. When the forecast flags a real risk, you are the one raising it, with a fix and a date attached, rather than the client calling to ask what happened. That single habit, reliably executed, is what turns a vendor-management relationship into one where you are asked to take on more scope, not audited to keep what you have.</p>
+
+    <table class="tb">
+      <tr><th>Who is at the table</th><th>What they are measured on</th><th>What the forecast gives them</th></tr>
+      <tr><td><b>Operations or account leader</b></td><td>Throughput against threshold; renewal</td><td>A capacity number 90 days before it bites, and a lever to move it before it becomes an escalation</td></tr>
+      <tr><td><b>Team leader</b></td><td>Team performance; their own standing</td><td>A defensible, data-backed reason to ask for help early &mdash; and credit for coaching people up, not only for managing attrition</td></tr>
+      <tr><td><b>Finance</b></td><td>Onboarding and hiring cost; margin</td><td>Fewer last-minute backfills, lower repeat-recruitment cost, and a visible link between coaching and the cost of attrition</td></tr>
+      <tr><td><b>The client</b></td><td>No disruption to their operation; predictable cost</td><td>Advance notice instead of a surprise escalation &mdash; a partner who declares risk rather than hides it</td></tr>
+    </table>
+    <p class="small">Nobody at that table is being sold a training programme. Each of them is being sold a way to never be the last to know.</p>
+  </div>
+</section>
+
+<!-- 6 · THE PROOF -->
+<section class="pn" id="p5">
+  <div class="in">
+    <p class="k">06 &middot; The proof &middot; sector level, each figure with its mechanism</p>
+    <h2 class="t">Every figure traces to a source<span class="dot">.</span> <span class="soft">And can be walked through in a room.</span></h2>
+    <div class="two">
+      <div>
+        <p class="small" style="margin:0 0 6px"><strong style="color:#fff">If you own cost of ramp</strong> &middot; COO, site head, GCC head, shared services, delivery</p>
+        <div class="fx">
+          <div><b>77&nbsp;&rarr;&nbsp;93<i>%</i></b><span>Quality recovered in 90 days on an escalated technical-support account, while headcount ramped 70% &mdash; which is when quality normally falls.</span><em class="m">Mechanism: judgment standards rebuilt at the point of contact, then held</em></div>
+          <div><b>~30<i>%</i></b><span>Fewer new-hire attritions and underperformers in a sales-outsourcing operation.</span><em class="m">Mechanism: a competency-measurement and coaching architecture for new hires and their managers</em></div>
+          <div><b>70&nbsp;&rarr;&nbsp;89<i>%</i></b><span>CSAT rebuilt and held across a 1,600-person BPO operation.</span><em class="m">Mechanism: fixed at the point of customer contact, then held across the floor</em></div>
+          <div><b>79&nbsp;&rarr;&nbsp;89<i>%</i></b><span>30-day new-hire CSAT measured at the end of the ramp, not the end of training. A second cohort moved 88&nbsp;&rarr;&nbsp;98% on the same measure.</span><em class="m">Mechanism: capability built at the point of entry</em></div>
+        </div>
+      </div>
+      <div>
+        <p class="small" style="margin:0 0 6px"><strong style="color:#fff">If you own risk and evidence</strong> &middot; compliance, quality, regulated operations</p>
+        <div class="fx">
+          <div><b>30<i>d</i>&nbsp;&rarr;&nbsp;4<i>d</i></b><span>Resolution time in a compliance operation at a global e-commerce marketplace, with errors down over 90%.</span><em class="m">Mechanism: rebuilt by working backwards from the customer; training was the last of five fixes, not the first &mdash; which is why it held</em></div>
+          <div><b>5.00</b><span>Facilitator rating, 100% would recommend, across three live cohorts in Europe and Asia &mdash; scored by participants, not by the facilitator.</span><em class="m">For an auditor&rsquo;s question: every figure traces to a source document</em></div>
+          <div><b>3 <i>awards</i></b><span>Brandon Hall Gold 2021, Best Results of a Learning Program. Brandon Hall Silver 2017, Competencies and Skill Development. Golden Peacock National Training Award 2017.</span><em class="m">Externally judged &middot; SLII&reg; and COPC&reg; certified</em></div>
+        </div>
+      </div>
+    </div>
+    <p class="small">Led in-role, stated at sector level by contract. No client names anywhere on this site. <a href="/evidence">Every figure, with its source &rarr;</a></p>
+  </div>
+</section>
+
+<!-- 7 · QUESTIONS OPERATIONS LEADERS ASK -->
+<section class="pn" id="faq">
+  <div class="in">
+    <p class="k">07 &middot; Questions operations leaders ask</p>
+    <h2 class="t">Before the first conversation<span class="dot">.</span></h2>
+    <div class="faq">
+      <div class="fq"><h3>What is time to proficiency, and why does it decide margin?</h3><p>Time to proficiency is the gap between an offer and a hire who can carry the work unsupervised. It has two halves most operations report as one: offer-to-floor, which ends at graduation, and the days after graduation before the seat actually earns. An account is paying for those seats the whole time, so the length of that window — not the headcount number — is what decides whether the quarter makes margin.</p></div>
+      <div class="fq"><h3>How do you forecast a bench 90 days out?</h3><p>Per account and per cohort, from signals the operation already generates: dialer statistics, quality scores, attendance and assessments. Tenured attrition, new-hire attrition and seats still in ramp are modelled separately rather than reported as one number, so an existing-business gap is visible as early as a ramp gap. The output is delivery-ready seats against seats needed at 30, 60 and 90 days, with an honest uncertainty band and the first week the bench falls below 90% of need.</p></div>
+      <div class="fq"><h3>What data do you need, and does anything leave our environment?</h3><p>One extract from systems you already run. No new platform to host, no audio stored, and no employee-facing step without your legal sign-off. Indicator scores are kept; transcripts are read only where signals disagree.</p></div>
+      <div class="fq"><h3>Who owns this — operations or L&D?</h3><p>Operations. The diagnosis is priced against the cost of seats paid for but not yet productive, so it buys on the operations budget rather than the learning budget. Heads of L&D are usually the champion and the route in, but the number belongs to the COO, the site head or the shared-services lead.</p></div>
+      <div class="fq"><h3>What does the engagement cost and how long is it?</h3><p>The entry point is a four-week diagnosis on one account: a 90-day bench forecast, attrition modelled by tenure, a baseline your controller signs, and one recommended action with an owner, a date and a number. It is a fixed fee for one account, and the fee is part of the engagement total rather than on top of it. If the diagnosis finds no material gap, we say so and stop.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 · WHO, AND AFTER -->
+<section class="pn after" id="p6">
+  <div class="in">
+    <p class="k">08 &middot; Who you would be working with, and what comes after</p>
+    <h2 class="t">An operator who built these systems from inside<span class="dot">.</span> <span class="soft">Not an advisor describing them.</span></h2>
+    <div class="fx c3">
+      <div><b>E-commerce GCC</b><span>Global learning leadership for the compliance organisation of a large e-commerce marketplace across five countries.</span></div>
+      <div><b>Technology services GCC</b><span>Enterprise transformation; capability programmes across 20+ countries.</span></div>
+      <div><b>IT and BPO delivery GCC</b><span>Scale operations and quality systems in high-risk delivery.</span></div>
+    </div>
+    <div class="list">
+      <a class="row" href="/capability-forward"><b>Capability Forward, in full</b><span>The offer on one page: the three loops, the 120 days, what you hold at each gate.</span></a>
+      <a class="row" href="/programs"><b>Programs</b><span>Leadership, onboarding, quality turnaround and train-the-trainer: what each builds, what changes and how it is measured.</span></a>
+      <a class="row" href="/whitepapers"><b>Whitepapers</b><span>Six papers from live floors: time to competence, quality frameworks, rapid scaling, talent academies and judgment.</span></a>
+      <a class="row" href="/leadership-skills-training"><b>Leadership skills training</b><span>The five skills that decide outcomes under pressure, how to train them so they last, and how to measure it.</span></a>
+      <a class="row" href="/simulate"><b>Test your own judgment under pressure</b><span>The five-crisis leadership simulation: your decisions compound, and you get a Leadership Architecture Report in under four minutes.</span></a>
+      <a class="row" href="/work-intelligence"><b>The expansion: Work Intelligence</b><span>Once one account is proven &mdash; the capability operating system across the floor.</span></a>
+      <a class="row" href="/about"><b>About Shyam</b><span>24+ years inside large global delivery operations, as the operator who ran the systems. The record, stated at sector level, with the awards behind it.</span></a>
+    </div>
+    <div class="acts" style="margin-top:26px"><a class="btn" href="/engage">Start the March Bench Diagnosis &rarr;</a><a class="btn g" href="/capability-forward">The offer on one page</a></div>
+    <p class="small" style="margin-top:22px"><strong style="color:#fff">Head of L&amp;D?</strong> You are the person who will see this first. Bring it to your operations lead: the diagnosis is priced against their number and buys on their budget. <a href="/capability-forward">The one-pager to forward &rarr;</a></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <section class="section" style="padding-top:72px;padding-bottom:36px">
+    <img src="/logo-lockup-light.png" alt="SSUNDAR. — Judgment-Centered Leadership Design" class="footer-logo" width="880" height="266">
+    <div class="red-line-thick" style="margin:20px 0"></div>
+    <p style="font-family:var(--body);font-size:14px;font-weight:500;color:rgba(255,255,255,0.4);max-width:520px;line-height:1.7;margin-bottom:36px">Capability Forward: know in January whether your March bench will hold. One account, four weeks to the first forecast and the first action, proof in 120 days. Contact centres, BPO, shared services, GCCs, sales-as-a-service and people-intensive delivery. Asia, North America and Europe.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:14px 28px;margin-bottom:36px">
+      <a class='footer-link' href='/engage'>Start the March Bench Diagnosis<span class="dot">.</span></a>
+      <a class='footer-link' href='/capability-forward'>The offer on one page<span class="dot">.</span></a>
+      <a class='footer-link' href='/evidence'>Evidence<span class="dot">.</span></a>
+      <a class='footer-link' href='/about'>About Shyam<span class="dot">.</span></a>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:14px 28px;margin-bottom:28px">
+      <a href="mailto:shyam@ssundar.com" class="footer-link">shyam@ssundar.com</a>
+      <a href="https://linkedin.com/in/shyamsundarmv" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn &rarr;</a>
+      <a href="https://www.linkedin.com/company/ssundar/" target="_blank" rel="noopener noreferrer" class="footer-link">Follow SSUNDAR. on LinkedIn &rarr;</a>
+      <a href="https://calendly.com/shyam-ssundar/30min?utm_source=ssundar&amp;utm_medium=site&amp;utm_content=footer" target="_blank" rel="noopener noreferrer" class="footer-link" style="color:var(--red)">Book a 30-minute call &rarr;</a>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center">
+      <span style="font-family:var(--mono);font-size:10px;font-weight:700;color:rgba(255,255,255,0.25);letter-spacing:0.05em">&copy; 2026 SSUNDAR.</span>
+      <a href="/terms" style="font-family:var(--mono);font-size:10px;font-weight:700;color:rgba(255,255,255,0.35);letter-spacing:0.05em;text-decoration:none;text-transform:uppercase">Terms</a>
+      <a href="/privacy" style="font-family:var(--mono);font-size:10px;font-weight:700;color:rgba(255,255,255,0.35);letter-spacing:0.05em;text-decoration:none;text-transform:uppercase">Privacy</a>
+      <a href="/cookie-policy" style="font-family:var(--mono);font-size:10px;font-weight:700;color:rgba(255,255,255,0.35);letter-spacing:0.05em;text-decoration:none;text-transform:uppercase">Cookies</a>
+      <a href="/disclaimer" style="font-family:var(--mono);font-size:10px;font-weight:700;color:rgba(255,255,255,0.35);letter-spacing:0.05em;text-decoration:none;text-transform:uppercase">Disclaimer</a>
+      <a href="mailto:privacy@ssundar.com?subject=Data%20Removal%20Request" style="font-family:var(--mono);font-size:10px;font-weight:700;color:rgba(255,255,255,0.35);letter-spacing:0.05em;text-decoration:none;text-transform:uppercase">Remove my data</a>
+    </div>
+  </section>
+</footer>
+
+<script src="app.js"></script>
+<script src="/bench-sim.js?v=20261123a" defer></script>
+<script src="/cookie-consent.js"></script>
+</body>
+</html>
