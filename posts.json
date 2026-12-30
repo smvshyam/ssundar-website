@@ -1449,6 +1449,16 @@
       "file": "insight-certification-attempts-doubled.html",
       "excerpt": "New-hire certification pass rate looked identical for four straight quarters. It counted whether someone eventually passed, not how many tries it took, and the number of tries had quietly doubled.",
       "published": true
+    },
+    {
+      "title": "First-Call Resolution Held at Eighty-Two Percent for Four Quarters. The Escalation Layer Absorbing It Tripled.",
+      "slug": "insight-fcr-escalation-tripled",
+      "date": "2026-12-30",
+      "category": "SYSTEMS ARCHITECTURE",
+      "readTime": "4 min",
+      "file": "insight-fcr-escalation-tripled.html",
+      "excerpt": "First-call resolution read eighty-two percent for four quarters running. The warm-transfer share behind those closes nearly tripled in the same window, a cost the topline resolution number has no way of carrying.",
+      "published": true
     }
   ]
 }
